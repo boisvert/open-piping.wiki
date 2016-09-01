@@ -1,6 +1,6 @@
 # Open piping: lowering the barriers to data science
 
-[do a test run](www.boisvert.me.uk/openpiping)
+Do a [test run](www.boisvert.me.uk/openpiping)
 
 This project is a system of "pipes" - of graphical functional programming for SOA and data processing applications.
 
