@@ -1,5 +1,7 @@
 # Open piping: lowering the barriers to data science
 
+[do a test run](www.boisvert.me.uk/openpiping)
+
 This project is a system of "pipes" - of graphical functional programming for SOA and data processing applications.
 
 Its purpose is to have a graphical tool that can prolong the availability of Open data and services with an Open system for user-defined processes. Such a system would have to be at once:
