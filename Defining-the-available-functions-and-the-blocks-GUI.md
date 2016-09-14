@@ -15,10 +15,10 @@ More about gui:
             "args": <number-of-arguments>,
 How many arguments in the function = how many in-points for the block  
 
-            optional "blockCode": <some HTML code for the block>
-The code used to display the block; by default, the block name is used  
+            "blockCode": <HTML code for the block>
+The optional HTML code used to display the block. By default, the block's name is used  
 
-            optional "getExp": <a JQuery expression which returns the value for the block to form the s-expression>`  
+            "getExp": <a JQuery expression to compute the value >
 The s-expression is made by finding the expression for each block and traversing the block structure; by default, the block name is used  
 
             }
