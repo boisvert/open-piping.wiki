@@ -1,8 +1,8 @@
 The functional blocks, and the details needed to make them available in the graphical user interface, are defined in `functions.json`. The file follows this notation:
 
     {
-        gui: ...
-        js: ...
+        "gui": ...
+        "js": ...
     }
 
 * `gui`lists the blocks the user can drag and drop
@@ -15,10 +15,10 @@ More about gui:
             "args": <number-of-arguments>,
 How many arguments in the function = how many in-points for the block  
 
-            "blockCode": <HTML snippet>
+            "blockCode": <HTML snippet>,
 The optional HTML code used to display the block. By default, the block's name is used  
 
-            "getExp": <JQuery expression>
+            "getExp": <JQuery expression>,
 The optional expression computes and returns the value for the block to be used in the s-expression; by default, the block name is used.
 
             }
@@ -26,15 +26,20 @@ The optional expression computes and returns the value for the block to be used 
 
 More about js:
 
-`js: {`  
-    `<block name>: {`  
-        `"args": <argument names list> // e.g. "a,b" - as in the language - used to make the function in the target language`  
-        `"body": <body of function> // e.g. "return a+b" - as in the language...`  
-        `optional "requires": <list of required functions> // e.g. ["sqrt", "plus"]`  
-                                                          `// - pre-requisite functions needed to define the current one`  
-                                                          `// by default, there are no prerequisites (empty list)`
-`}`  
+    js: {
+        <block name>: {
+            "args": <argument names list>
+e.g. "a,b" - as in the language - used to make the function in the target language
 
+            "body": <body of function>
+e.g. "return a+b" - as in the language...
+
+            "requires": <list of required functions>
+
+Optional. e.g. ["sqrt", "plus"]
+- pre-requisite functions needed to define the current one by default, there are no prerequisites (empty list)
+
+    }
 
 `{`  
     `"gui": {`  
