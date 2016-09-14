@@ -14,7 +14,7 @@ The functional blocks, and the details needed to make them available in the grap
         }
     }
 
-# File notation
+## File notation
 The file notation is explained below.
 
     {
@@ -25,7 +25,7 @@ The file notation is explained below.
 * `gui`lists the blocks the user can drag and drop
 * `js` gives the JavaScript code for the functions defined by each block. More languages are planned, but only JavaScript is implemented at present
 
-# GUI blocks
+## GUI blocks
 The `"gui":` elements are defined as follows:
 
     "gui": {
@@ -42,7 +42,7 @@ The optional expression computes and returns the value for the block to be used 
             }
     }
 
-# JavaScript
+## JavaScript
 The `"js":` element is detailed here:
 
     js: {
