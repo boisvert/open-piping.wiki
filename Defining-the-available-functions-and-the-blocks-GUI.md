@@ -29,15 +29,14 @@ More about js:
     js: {
         <block name>: {
             "args": <argument names list>
-e.g. "a,b" - as in the language - used to make the function in the target language
+e.g. `"a,b"` - as in the language; used to make the function in the target language
 
             "body": <body of function>
-e.g. "return a+b" - as in the language...
+e.g. `"return a+b"`; as in the language.
 
             "requires": <list of required functions>
 
-Optional. e.g. ["sqrt", "plus"]
-- pre-requisite functions needed to define the current one by default, there are no prerequisites (empty list)
+Optional pre-requisite functions needed to define the current one. e.g. `["sqrt", "plus"]`; empty by default.
 
     }
 
