@@ -1,6 +1,6 @@
 # Open piping: lowering the barriers to data science
 
-Do a [test run](http://boisvertwv.cluster021.hosting.ovh.net/openpiping)
+Try the  [application](http://boisvertwv.cluster021.hosting.ovh.net/openpiping)
 
 This project is a system of "pipes" - of graphical functional programming for SOA and data processing applications.
 
